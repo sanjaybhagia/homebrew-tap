@@ -7,22 +7,22 @@ class Perspio < Formula
   on_macos do
     on_arm do
       url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.1/perspio_v0.0.1_darwin_arm64.tar.gz"
-      sha256 "04b7a108ade2d196a2b74669b796334bb253496f4bd2a556e548d08207bb5b32"
+      sha256 "e273bb3c7fd7ed10a4d4fc6691d8ef21a17117f63b07bb27dc411b068c60f2c9"
     end
     on_intel do
       url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.1/perspio_v0.0.1_darwin_amd64.tar.gz"
-      sha256 "6d1301335ede27e7df5dc2dc78bbcbeaf5f96b34ba6cc6d46712e546465bbfcb"
+      sha256 "837dc61ea61160909d9e272f6415748d3f05d3ccaf609eb3731ebfb152af17e7"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.1/perspio_v0.0.1_linux_arm64.tar.gz"
-      sha256 "25d74400d5bad55670e51b0b6b41bdae249376b9554a7f6ff24aa32261b12bef"
+      sha256 "f2de1929ca2e642afbc3720ea2a38c245d27491365ec00c08ce5e07897ae9971"
     end
     on_intel do
       url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.1/perspio_v0.0.1_linux_amd64.tar.gz"
-      sha256 "b11f4e1fcce505ee01b38a3d5da361068458eadea65362c73dc4e9b1475855d3"
+      sha256 "e82ec5d4d64afe6fd88d9dced73cd79f597722f13eaa82a5fd8cb7facda047d4"
     end
   end
 
