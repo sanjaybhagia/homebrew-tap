@@ -1,28 +1,28 @@
 class Perspio < Formula
   desc "Command-line interface for the Perspio API"
   homepage "https://github.com/sanjaybhagia/perspio-cli"
-  version "0.0.3"
+  version "0.0.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.3/perspio_v0.0.3_darwin_arm64.tar.gz"
-      sha256 "1a193f033404ad5c2fd772d41a2db57d0ec7a04309cf83153a14e9605128ac89"
+      url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.4/perspio_v0.0.4_darwin_arm64.tar.gz"
+      sha256 "30b637f2f01b7daf06d5c1a1a63d358d9b35fc926aafa8db1335b890007332e0"
     end
     on_intel do
-      url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.3/perspio_v0.0.3_darwin_amd64.tar.gz"
-      sha256 "099a6547f1a890c35118b81f18615cb1cc8fc2ee6ea4825b81e7cf1205e4dd4e"
+      url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.4/perspio_v0.0.4_darwin_amd64.tar.gz"
+      sha256 "c29e97bf081a756e55757ce49eb80b8df517d34e5e49732e4bb96f92242c3f84"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.3/perspio_v0.0.3_linux_arm64.tar.gz"
-      sha256 "1f78b620610c30231e1d21dda3179741af7b88001f3f64925ea5c89cd1a13f10"
+      url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.4/perspio_v0.0.4_linux_arm64.tar.gz"
+      sha256 "40728b1554e9ae50342056cd38f0b5f60717c84bc5188433846864dbec72a220"
     end
     on_intel do
-      url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.3/perspio_v0.0.3_linux_amd64.tar.gz"
-      sha256 "d013d3b9ab1b9ce5f66b7f91f3e1600592dce2a4a0fc87e75f422acba9781673"
+      url "https://github.com/sanjaybhagia/perspio-cli/releases/download/v0.0.4/perspio_v0.0.4_linux_amd64.tar.gz"
+      sha256 "d865c083c29b565851e34ae8bb08fdc236cc4c50f16ef1eb6c4be35f9b91e143"
     end
   end
 
